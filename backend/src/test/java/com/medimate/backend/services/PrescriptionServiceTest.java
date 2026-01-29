@@ -22,6 +22,7 @@ import org.junit.jupiter.api.extension.ExtendWith;
 import org.mockito.InjectMocks;
 import org.mockito.Mock;
 import org.mockito.junit.jupiter.MockitoExtension;
+import org.springframework.test.util.ReflectionTestUtils;
 
 @ExtendWith(MockitoExtension.class)
 class PrescriptionServiceTest {
@@ -64,10 +65,12 @@ class PrescriptionServiceTest {
         PrescriptionRequest request = sampleRequest();
         ValidationResultDto validation = new ValidationResultDto();
         validation.setHasConflicts(false);
+        ReflectionTestUtils.setField(prescriptionService, "mediCoreClient", mediCoreClient);
         when(mediCoreClient.validatePrescription(request)).thenReturn(validation);
 
         ValidationResultDto result = prescriptionService.validatePrescription(request);
         assertEquals(false, result.isHasConflicts());
+        verify(mediCoreClient, times(1)).validatePrescription(request);
     }
 
     private PrescriptionRequest sampleRequest() {
