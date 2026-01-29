@@ -1,0 +1,2 @@
+C:\MinGW\bin\ar.exe qc libmedicore.a CMakeFiles/medicore.dir/src/engine.cpp.obj CMakeFiles/medicore.dir/src/prescription.cpp.obj CMakeFiles/medicore.dir/src/medicine.cpp.obj CMakeFiles/medicore.dir/src/dosage.cpp.obj CMakeFiles/medicore.dir/src/symptom.cpp.obj CMakeFiles/medicore.dir/src/conflict.cpp.obj CMakeFiles/medicore.dir/src/rules.cpp.obj
+C:\MinGW\bin\ranlib.exe libmedicore.a

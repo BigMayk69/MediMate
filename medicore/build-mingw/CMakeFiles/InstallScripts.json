@@ -1,0 +1,9 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/Mayank/Downloads/projects/mediMate/medicore/build-mingw/cmake_install.cmake",
+		"C:/Users/Mayank/Downloads/projects/mediMate/medicore/build-mingw/_deps/json-build/cmake_install.cmake",
+		"C:/Users/Mayank/Downloads/projects/mediMate/medicore/build-mingw/_deps/cpp-httplib-build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

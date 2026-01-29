@@ -1,0 +1,34 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: medimate-backend
+  datasource:
+    url: jdbc:h2:mem:medimate
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+
+medicore:
+  engine:
+    url: http://localhost:8080
+    timeout: 5000
+    enabled: false  # Set to false to use mock validation (standalone mode)
+
+logging:
+  level:
+    com.medimate: DEBUG
+    org.springframework: INFO
+

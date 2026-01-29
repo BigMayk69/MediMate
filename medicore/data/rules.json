@@ -1,0 +1,35 @@
+{
+  "rules": [
+    {
+      "id": "R001",
+      "name": "Aspirin-Warfarin Interaction",
+      "severity": "HIGH",
+      "description": "Aspirin and Warfarin together increase bleeding risk",
+      "conditions": {
+        "medicines": ["aspirin", "warfarin"]
+      },
+      "action": "warn"
+    },
+    {
+      "id": "R002",
+      "name": "Maximum Daily Paracetamol",
+      "severity": "CRITICAL",
+      "description": "Paracetamol should not exceed 4000mg per day",
+      "conditions": {
+        "medicine": "paracetamol",
+        "maxDailyDose": 4000
+      },
+      "action": "block"
+    },
+    {
+      "id": "R003",
+      "name": "Ibuprofen-Aspirin Interaction",
+      "severity": "MEDIUM",
+      "description": "Ibuprofen may reduce aspirin's cardioprotective effects",
+      "conditions": {
+        "medicines": ["ibuprofen", "aspirin"]
+      },
+      "action": "warn"
+    }
+  ]
+}
